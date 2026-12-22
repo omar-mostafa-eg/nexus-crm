@@ -23,6 +23,14 @@ Nexus CRM is a working CRM for a small team: a shared customer directory, a Cust
 
 Nothing is sent anywhere. Open DevTools and look at `localStorage` to see the ciphertext.
 
+<p align="center">
+  <img src="screenshots/customer-360.png" width="49%" alt="A customer page: contact details, lifetime value, ledger and timeline">
+  <img src="screenshots/settings.png" width="49%" alt="Settings: acting role, theme and accent, workspace, encryption, backup">
+</p>
+<p align="center"><img src="screenshots/mobile-customers.png" width="300" alt="The customer directory on a phone"></p>
+
+The same page on a phone, and the two screens that carry the point: the Customer 360 view, where the contact details are decrypted for the signed-in tier, and Settings, where the tier, the masking switch and the backup live.
+
 ## What actually works
 
 - **Workspace setup.** Name, currency (EGP, SAR, AED, USD, EUR), workflow preset and a passphrase. The passphrase derives the key; nothing is stored in the clear.
