@@ -1,15 +1,18 @@
-Nexus CRM: documentation
+Nexus CRM (browser implementation)
 
-The Nexus application and its source code are a team project. The original
-repository (https://github.com/Omar-Mohamad/Nexus-CRM-Project) carries no
-licence file, so no open-source licence has been granted for the application or
-its source, and all rights to them remain with the team. Nothing in this
-repository grants a right to use, copy, modify or redistribute the application.
+Copyright (c) 2026 Omar Mostafa. All rights reserved.
 
-The text, diagrams and screenshots in this repository were written and made by
-Omar Mostafa, (c) 2026, all rights reserved. You may quote short excerpts with a
-link back to this repository. The screenshots show the Nexus interface, which
-belongs to the team.
+The application code in this repository (index.html, styles.css, app.js and the
+assets written for it) is my own work. You may read it, learn from it, and quote
+short excerpts with a link back to this repository. If you want to reuse it in
+your own project, ask me first.
 
-Nexus is a course project. It has not been certified or audited, and it is not
-affiliated with or endorsed by any company named in its code or documentation.
+The header artwork belongs to the identity system used across my repositories
+and carries the same terms.
+
+The Nexus name and the original Windows application are the work of the team
+that built them (https://github.com/Omar-Mohamad/Nexus-CRM-Project). This
+repository is an independent browser implementation of the same product idea,
+shares no code with that application, and does not claim to be it.
+
+The demo data in the app is invented. No real customer information is included.
