@@ -13,7 +13,7 @@ I built this with Omar Mohamed, who led the project. This repository is my docum
 
 `1.0.0` · Windows 10/11 (64-bit) · no cloud account, no subscription, no telemetry
 
-<p align="center"><img src="screenshots/01-deployment.png" width="880" alt="First run: choosing whether this PC is the host, a workstation, or standalone"></p>
+<p align="center"><img src="screenshots/01-deployment%20(4).png" width="880" alt="First run: choosing whether this PC is the host, a workstation, or standalone"></p>
 
 First run on a clean PC: one office machine becomes the host, the others pair with it. Captured from the app's own `ui/` folder.
 
@@ -75,7 +75,7 @@ The interface is not a web app on a server. WebView2 maps the virtual host `http
 
 Financial masking is a workspace setting, on by default. When it is on, `IT_ADMIN` sees totals as `E£ ••••` while the owner, ops managers and the front desk see the figures. Two guards sit behind the tier table: nobody can assign a tier at or above their own, and the last active owner is protected from demotion and deactivation. Every refused attempt is written to the audit log as `CLEARANCE_DENIED`.
 
-<p align="center"><img src="screenshots/02-branding.png" width="880" alt="Branding step: company name, currency, logo upload, eight brand accents and a live preview"></p>
+<p align="center"><img src="screenshots/02-branding%20(4).png" width="880" alt="Branding step: company name, currency, logo upload, eight brand accents and a live preview"></p>
 
 Setup step two: the workspace is co-branded with the company's own name, logo and accent, and Nexus stays visible as the platform underneath.
 
@@ -97,11 +97,11 @@ The vocabulary covers sign-in and lockout (`LOGIN_SUCCESS`, `LOGIN_FAILED`, `LOG
 - **Encrypted backups** written beside the database, restorable on another PC with the recovery key.
 - **Bilingual interface**, English and Arabic with a real RTL layout, light and dark themes, eight accent colours, company logo upload capped at 256 px, and keyboard shortcuts (`/`, `N`, `1`, `2`, `3`, `Esc`). No external fonts, scripts or CDNs: the page makes no network request of its own.
 
-<p align="center"><img src="screenshots/03-workflow.png" width="880" alt="Workflow step: five business presets, four custom customer attributes and optional sample data"></p>
+<p align="center"><img src="screenshots/03-workflow%20(4).png" width="880" alt="Workflow step: five business presets, four custom customer attributes and optional sample data"></p>
 
 Setup step three: the preset decides each customer's KPIs, ledger and record form. The same screen in Arabic, right to left:
 
-<p align="center"><img src="screenshots/04-arabic.png" width="880" alt="The same setup screen in Arabic, laid out right to left"></p>
+<p align="center"><img src="screenshots/04-arabic%20(4).png" width="880" alt="The same setup screen in Arabic, laid out right to left"></p>
 
 ## Stack
 
