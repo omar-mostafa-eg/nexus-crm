@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nexus CRM</title>
+<meta name="description" content="A local-first CRM in the browser: encrypted contact fields, five access tiers, an audit log. Runs on your device with no server.">
+<meta name="theme-color" content="#FBFAF6">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="root" aria-live="polite"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script>window.addEventListener("error",e=>{document.getElementById("root").textContent="ERR: "+e.message+" @ line "+e.lineno;});window.addEventListener("unhandledrejection",e=>{document.getElementById("root").textContent="REJ: "+(e.reason&&(e.reason.stack||e.reason.message)||e.reason);});</script>
+<script src="app.js"></script>
+</body>
+</html>
