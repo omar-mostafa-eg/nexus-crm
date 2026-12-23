@@ -235,3 +235,52 @@ tr:last-child td{border-bottom:0}
 @media(min-width:900px){ .side{display:block} }
 
 .shell{width:100%}
+
+/* phone hardening: figures, badges and buttons never wrap or clip at 390px */
+.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}
+.metric{min-width:0; overflow:hidden}
+.metric .k{white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.metric .v{white-space:nowrap; font-size:clamp(11.5px,3.5vw,15px); letter-spacing:-.01em}
+.pill{flex:0 0 auto}
+.item .right{white-space:nowrap; flex:0 0 auto; font-size:clamp(12px,3.4vw,13px)}
+.item .spread{align-items:flex-start}
+.item .title{overflow-wrap:anywhere}
+.item .sub{overflow-wrap:anywhere}
+.spread > *{min-width:0}
+.btn,.iconbtn{white-space:nowrap}
+.row{flex-wrap:wrap}
+td,th{white-space:normal}
+.tblwrap table{min-width:420px}
+@media(max-width:420px){
+  .metrics{grid-template-columns:1fr 1fr}
+  .metric:first-child{grid-column:1 / -1}
+  .metric{overflow:visible}
+  .metric .v{font-size:15px}
+  .appbar .inner{gap:8px}
+  .wsname{max-width:30vw}
+  .pill{font-size:9px; padding:3px 7px}
+  .iconbtn{padding:6px 9px; min-height:34px}
+  h1{font-size:25px}
+  .card{padding:14px}
+}
+
+/* phones: tables become stacked rows instead of a clipped grid */
+@media(max-width:520px){
+  .tblwrap{overflow:visible; margin:0}
+  .tblwrap table{min-width:0; display:block}
+  .tblwrap thead{display:none}
+  .tblwrap tbody{display:block}
+  .tblwrap tr{display:block; padding:11px 0; border-bottom:1px solid var(--line)}
+  .tblwrap tr:last-child{border-bottom:0}
+  .tblwrap td{display:inline-block; border:0; padding:0 10px 0 0; vertical-align:middle}
+  .tblwrap td:first-child{display:block; padding:0 0 5px; font-weight:600}
+  .tblwrap td:last-child{padding-right:0}
+  .tblwrap td .btn{padding:4px 9px; min-height:30px}
+}
+
+@media(max-width:520px){
+  .tblwrap table.audit td{display:block; padding:0 0 4px}
+  .tblwrap table.audit td:nth-child(2){font-size:13px}
+  .tblwrap table.audit td:nth-child(3){font-family:var(--mono); font-size:11px; letter-spacing:.04em; color:var(--accent)}
+  .tblwrap table.audit td:nth-child(4){font-size:13px}
+}
