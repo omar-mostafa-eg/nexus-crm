@@ -512,7 +512,7 @@ function viewAudit() {
       <td>${esc(a.target)}<div class="faint small">${esc(a.details)}</div></td>
     </tr>`).join('');
   return `<div class="spread" style="margin-bottom:14px"><div><div class="eyebrow">Append-only</div><h1>Audit log</h1></div><span class="pill">${S.db.audit.length}</span></div>
-    <div class="card"><div class="tblwrap"><table><thead><tr><th>When</th><th>Actor</th><th>Action</th><th>Target</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
+    <div class="card"><div class="tblwrap"><table class="audit"><thead><tr><th>When</th><th>Actor</th><th>Action</th><th>Target</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
 }
 
 function viewSettings() {
